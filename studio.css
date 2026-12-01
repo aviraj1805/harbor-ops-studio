@@ -59,6 +59,7 @@ i {
   min-height: calc(100vh - 74px);
 }
 aside {
+  min-width: 0;
   padding: 42px 16px;
   background: #e8eee6;
   border-right: 1px solid var(--line);

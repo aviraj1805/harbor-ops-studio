@@ -6,6 +6,8 @@ A Solutions Engineer case study for the Port of Los Angeles security operations 
 
 ## Review the six deliverables
 
+[Download the six-page submission packet](Harbor-Ops-Case-Study.pdf). Each page covers one task and links back to the working demo.
+
 | Task | Written deliverable | Interactive demonstration |
 | --- | --- | --- |
 | 1 | [Onboarding process](documents/01-onboarding.md) | Choose a fictional circuit, complete readiness checks and rehearse a patrol. |
