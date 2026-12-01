@@ -1,23 +1,23 @@
 # Expanding from security to asset inspection
 
-Start with repeat imagery of one approved, noncritical facility asset. Maintenance has a concrete decision to make: whether a visible change merits a closer inspection. The pilot can reuse trained staff and repeatable missions while producing evidence the engineering team can judge.
+I’d ask Maintenance for one routine inspection where a repeat photograph helps someone decide whether to send an inspector. I’d pick a noncritical asset with an agreed reference view. That gives the reviewer a fair way to judge whether the second image was worth collecting.
 
-## Choose a use case with an owner
-**Facility inspections — first pilot.** Engineering selects a suitable asset and labels acceptable views. An approved repeatable mission captures comparable images. A maintenance reviewer attaches accepted evidence to a work order. Track accepted image sets and staff time per inspection.
+## Why I’d pilot inspections first
+**Asset inspection.** Engineering defines an acceptable image and the decision it supports. Use a repeatable mission, attach the reviewed image and mission reference to the work order, and measure usable image sets and total staff time.
 
-**Environmental observations — second candidate.** The environmental lead reviews imagery of a designated test area for visible surface anomalies. Candidate AI-assisted flags require validated model performance and human review. A visible anomaly can initiate sampling. Imagery alone cannot identify a pollutant. Measure verified observations and false alerts per review hour.
+**Environmental monitoring.** A reviewer could flag a visible surface change for follow-up sampling. Before paying for AI-assisted flags, ask the environmental team to label examples and measure verified observations and false alerts per review hour. A photograph alone cannot identify the substance.
 
-**Logistics — defer until there is a decision owner.** A terminal manager could use periodic imagery to validate a staging-area occupancy estimate. Establish privacy boundaries, ground truth and the decision that changes before allocating dock capacity. Compare reviewed counts with manual samples.
+**Logistics.** Periodic imagery might help a terminal manager estimate staging-area occupancy. I’d defer this until someone identifies a scheduling decision that would change. Then compare reviewed counts with manual samples and agree privacy boundaries.
 
-## Six-week inspection pilot
-In week 1 Engineering times five existing inspections and documents their evidence requirements. In week 2 the aviation lead reviews permissions and site hazards, IT verifies access and retention, and Operations reserves a window that preserves security availability. Train one operator and one maintenance reviewer using a reference image set.
+## A six-week trial
+In week one, time five inspections using the current method, including preparation and review. In week two, confirm site and aviation approvals, retention and who can view the imagery. Reserve a window Operations can give up without affecting security. Train one operator and one maintenance reviewer using an accepted reference image.
 
-In weeks 3–5 collect ten paired inspections under comparable conditions. Record usable views, capture-to-review time, labor minutes and any security-window conflict. Use a mission reference in each work order. Validate any future analytics on labeled local samples before automating a decision. Route uncertain observations to an inspector.
+During weeks three to five, collect ten paired inspections under comparable conditions. Have the reviewer mark each set usable or explain why it needs another visit. Log capture-to-review time, labor minutes and any missed security window. Refer uncertain findings to an inspector.
 
-## Week 6 funding decision
-Proposed gates are nine of ten usable image sets, a 20% reduction in median staff minutes against baseline, and zero missed security windows attributable to the pilot. Include preparation and review labor. Calculate annual value as eligible inspections × validated minutes saved ÷ 60 × loaded hourly cost, less incremental licensing, staffing and maintenance. Finance supplies the inputs. A small pilot justifies a second validation cycle before a fleet-wide forecast.
+## The decision I’d take to Finance
+At week six, I’d propose a second trial if at least nine of ten image sets are usable, median staff time falls by 20% and the trial causes zero missed security windows. For example, a baseline median of 50 staff minutes would need to fall to 40. Those are proposed thresholds, not observed results.
 
-If gates pass, add one asset class with a named owner and capacity review. If evidence quality misses, revise the capture specification and rerun three paired inspections. If security capacity or regulatory approval is unresolved, pause expansion. At the quarterly review, the CSO and Engineering decide whether to fund additional capacity.
+If images miss the mark, revise the reference view and retest three pairs. If the trial displaces a security patrol, pause expansion and review capacity. Once the results hold for a second asset class, Finance can multiply eligible annual inspections by verified labor savings and subtract staffing, licenses and maintenance. Engineering and the CSO can then decide whether additional capacity pays for itself.
 
 ## Platform reference
 [FlytBase mission planning and repeatable routes](https://docs.flytbase.com/pre-flight-modules/planning/mission-planning)

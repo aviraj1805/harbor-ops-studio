@@ -1,22 +1,22 @@
 # Facilitator guide for a 20-minute onboarding
 
 ## 0–3 minutes · Discover
-“Walk me through the last time the control room needed a second view. Who asked, who checked the picture and what counted as enough evidence?” Ask which bottleneck matters most today. If planning is slow, spend two additional minutes comparing the two training routes and shorten the monitoring narration by two minutes. If evidence retrieval is slow, start with the handoff goal and give the operator the controls there.
+“When the control room asks for a second view, what happens next?” Let the operator finish. Ask who receives the result and what they need to see. If preparing the patrol is the sticking point, borrow two minutes from the monitoring segment. If finding the recording is harder, ask that operator to take the controls during handoff.
 
 ## 3–5 minutes · Set the outcome
-“By the end, you’ll be able to prepare a supervised training patrol and give the next shift a case it can retrieve.” Ask someone to play shift lead and someone to play the VMS operator. Point out that the synthetic exercise has no flight connection. Show where the real FlytBase planning and Flight Center workflows are documented.
+“Let’s leave the next shift a case they can pick up without calling us.” Ask one person to play the shift lead and another to receive the case. Show the fictional training basin. Explain that today’s controls run a simulation. Use the FlytBase links below to show where planning and monitoring live in the product.
 
 ## 5–10 minutes · Plan a perimeter exercise
-Open the patrol workspace. Ask the shift lead to choose either fictional circuit and explain the choice. Have them identify the three readiness checks and demonstrate the blocked start. Complete the checks together and run the rehearsal. In FlytBase, explain where an authorized pilot would review the mission, monitoring view and configured checklist. Ask what would cause the pilot to hold. Expected answer includes an unresolved site or airspace restriction.
+Open Patrol rehearsal. Invite the shift lead to pick a circuit and explain the choice. Before checking the boxes, show why the start button is unavailable. Ask, “What would make you hold this patrol even if the software let you start?” Discuss an unresolved site restriction. Review the three checks, run the simulation and let the participant hold it. Connect that decision to the pilot’s authority in a real operation.
 
 ## 10–15 minutes · Monitor and hand off
-Move to incident review. Generate the training alert, acknowledge it and read the synthetic observation. Ask the viewer what they can actually verify. Record a short observation, then hand the case to the supervisor. Have a second person retrieve the case ID and observation from the activity log. Ask what the operator would do if the picture were unavailable. Revert to existing procedures and record the gap.
+Open Incident review. Generate and acknowledge the training alert. Give the viewer a few seconds to inspect the cone, then ask them to dictate the case note. “Cone lying beside the bay marker” is supported by the picture. Who moved it is unknown. Hand off the case and ask the second person to read back its ID and observation. If the image were unavailable, record the gap and follow the existing control-room procedure.
 
-## 15–18 minutes · Teach-back
-Reset the rehearsal and hand control to the participant. “Show me how you know this exercise is ready, then leave me a case I can find.” Use one prompt at most. Mark whether the participant completed each workflow independently. If screen sharing fails, describe the same choices verbally and have the participant dictate the case note.
+## 15–18 minutes · Let the operator try
+Reset the exercise. “I’m the next shift. Leave me a case I can find.” Let the participant plan the rehearsal and complete a handoff. Record which steps they managed independently and where they needed a prompt. If screen sharing fails, have them talk you through the controls and dictate their note.
 
-## 18–20 minutes · Close
-“What should change before the next shift uses this?” Read back one named owner and date for each open item. Ask Operations to nominate the next shift and IT to confirm the VMS test channel. Agree the first weekly review date. Capture the baseline and the next exercise ID.
+## 18–20 minutes · Agree on the next shift
+Ask, “Would this case note be enough on your shift? What’s missing?” Read back their answer. Ask Operations to name the next shift for a drill and IT to name the person who can confirm the test channel. Agree a review date before ending the call.
 
 ## Product references
 [FlytBase mission planning](https://docs.flytbase.com/pre-flight-modules/planning/mission-planning) · [FlytBase Flight Center and navigation](https://docs.flytbase.com/navigating-flytbase/navigating-your-flytbase-platform)
